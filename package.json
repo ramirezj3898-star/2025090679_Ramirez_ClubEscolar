@@ -1,0 +1,13 @@
+{
+  "name": "club-escolar",
+  "version": "1.0.0",
+  "description": "Examen extraordinario de Programación Web: CRUD de inscripciones al club escolar (MVC)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
