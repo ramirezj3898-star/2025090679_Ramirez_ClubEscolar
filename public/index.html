@@ -1,1 +1,54 @@
-<!-- Formulario de inscripción y tabla de inscritos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Club escolar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Clubes escolares - CECyT</h1>
+
+  <form id="form-inscripcion">
+    <input type="hidden" id="id">
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" required>
+
+    <label for="correo">Correo:</label>
+    <input type="email" id="correo" required>
+
+    <label for="grupo">Grupo:</label>
+    <input type="text" id="grupo" required>
+
+    <label for="club">Club:</label>
+    <select id="club" required>
+      <option value="">Selecciona un club</option>
+      <option value="Ajedrez">Ajedrez</option>
+      <option value="Robótica">Robótica</option>
+      <option value="Danza">Danza</option>
+      <option value="Fútbol">Fútbol</option>
+      <option value="Programación">Programación</option>
+    </select>
+
+    <button type="submit" id="btn-submit">Guardar</button>
+    <button type="button" id="btn-cancelar" style="display:none;">Cancelar</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Grupo</th>
+        <th>Club</th>
+        <th>Fecha</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-body"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

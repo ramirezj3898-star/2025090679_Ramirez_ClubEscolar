@@ -1,1 +1,33 @@
-/* Estilos de la página */
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  max-width: 400px;
+  margin-bottom: 25px;
+}
+
+input, select, button {
+  padding: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
